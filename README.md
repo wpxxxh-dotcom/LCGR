@@ -149,3 +149,7 @@ applies to these extracts.
 The original telemetry sources are the [ESA Anomaly Dataset v2](https://doi.org/10.5281/zenodo.15237121)
 and the [GOCE Telemetry Data Collection](https://doi.org/10.5270/esa-7nc8pjp).
 The GOCE checks use [Patrick Fleith's ten-minute statistics](https://huggingface.co/datasets/patrickfleith/GOCE-satellite-telemtry/tree/988369ef223280a00901be830fb13a88bcea38e8).
+
+## License
+
+The code in this repository is licensed under the GNU General Public License, version 3 only (GPL-3.0-only). See [LICENSE](LICENSE). The case records, channel names, and reference scales extracted in `check_cases.csv` and `channels.json` remain under CC BY 4.0 as described above.
